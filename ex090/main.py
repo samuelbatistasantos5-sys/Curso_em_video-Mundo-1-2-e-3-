@@ -1,13 +1,14 @@
-nome = {'nome': input("Digite o nome do aluno: ")}
-media = {'media': float(input("Digite a média do alubo: "))}
+aluno = {}
 
-if media["media"] >= 7:
-    situacao = "Aprovado"
+aluno["nome"] = input("Nome do aluno: ")
+aluno["media"] = float(input(f"Digite a media de {aluno['nome']}: "))
+
+if aluno["media"] >= 7.0:
+    aluno["situaçao"] = "Aprovado"
+elif 5 <= aluno["media"] < 7:
+    aluno["situaçao"] = "Recuperação"
 else:
-    situacao = "Reprovado"
-aprovacao = {'situação': situacao }   
+    aluno["situaçao"] = "Reprovado"
 
-
-print(f"Nome: {nome['nome']}")
-print(f"A media de {nome['nome']}: {media['media']}")
-print(f"A situação do aluno é {aprovacao['situação']}")
+for chave, item in aluno.items():
+    print(f"- {chave} é igual a {item}")

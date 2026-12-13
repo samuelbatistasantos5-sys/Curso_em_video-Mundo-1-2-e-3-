@@ -2,7 +2,6 @@ from datetime import date
 
 ano_atual = date.today().year
 
-
 dados = {}
 
 dados["nome"] = input("Digite seu nome: ")
